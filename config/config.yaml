@@ -5,7 +5,8 @@ device:
   platform: "Android"
   device_name: "V2055A"  # VIVO真机
   platform_version: "14"
-  udid: "adb-958799630000503-j7Q7mn._adb-tls-connect._tcp"
+  # adb device中的id
+  udid: "R3CR10ZTMCB"
   app_package: "com.xingin.xhs"
   app_activity: ".index.v2.IndexActivityV2"
   automation_name: "UiAutomator2"

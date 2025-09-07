@@ -126,7 +126,7 @@ class CompetitorShopCollector:
                 current_package = self.driver.current_package
                 logger.info(f"当前应用包名: {current_package}")
                 if current_package != "com.xingin.xhs":
-                    logger.warning(f"⚠️ 当前不在小红书应用中: {current_package}")
+                    logger.warning(f"⚠️ 当前不在小红书应用中: {current_package}，请检查或手动打开小红书后重试")
                     return False
             except Exception as e:
                 error_msg = str(e).lower()

@@ -6,6 +6,8 @@ import sys
 import argparse
 from pathlib import Path
 
+from src.collectors.competitor_ads_collector import CompetitorAdsCollector
+
 # 添加项目根目录到Python路径
 project_root = Path(__file__).parent
 sys.path.insert(0, str(project_root))
@@ -21,12 +23,12 @@ def single_collection(xiaohongshu_id: str):
     """单个竞争对手采集（智能坐标增强）"""
     logger.info(f"🎯 单个竞争对手采集（智能坐标增强）: {xiaohongshu_id}")
     
-    collector = CompetitorShopCollector()
+    collector = CompetitorAdsCollector()
     
     try:
         if collector.connect_to_current_app():
             print(f"📱 智能坐标系统已激活，提供精准UI定位")
-            result = collector.collect_competitor_shop(xiaohongshu_id)
+            result = collector.collect_competitor_ads(xiaohongshu_id)
             
             if result["success"]:
                 logger.info("✅ 采集成功!")
